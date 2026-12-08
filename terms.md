@@ -5,7 +5,7 @@ title: Terms of Service
 
 # Terms of Service
 
-**Last updated:** 2026-10-14
+**Last updated:** 2026-12-08
 
 These Terms of Service govern your use of the **PickCharge** app. By
 using the App, you agree to these Terms. If you don't agree, please
@@ -62,7 +62,7 @@ Play:
   Google Play purchase is verified against Google's own records when the
   App requests a Premium feature, which is how Premium access is granted
   or revoked. See the
-  [Privacy Policy](./PRIVACY_POLICY.md) for what that check involves.
+  [Privacy Policy](./privacy.html) for what that check involves.
 
 ## 3. Estimates are estimates, not guarantees
 
@@ -106,7 +106,7 @@ unable to reach a charging station.
 The App requests your device location and stores a vehicle profile,
 consisting of your vehicle model and battery percentage, to give you
 personalized results. That information stays on your device and isn't
-stored on our servers. See the [Privacy Policy](./PRIVACY_POLICY.md) for full
+stored on our servers. See the [Privacy Policy](./privacy.html) for full
 details on what's collected and how it's used.
 
 ## 5. Acceptable use

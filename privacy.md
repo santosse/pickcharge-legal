@@ -9,7 +9,7 @@ This policy explains what information the **PickCharge** app collects,
 how it's used, and the choices you have. It describes the App as it
 currently works.
 
-**Last updated:** 2026-10-14
+**Last updated:** 2026-12-08
 
 ## 1. Information we collect
 
@@ -158,8 +158,11 @@ this data for advertising, and we do not sell it to third parties.
 - **Navigation apps.** If you tap to navigate to a station, the App opens
   Google Maps or Waze with that station's coordinates as the destination.
   From then on, that app's own privacy policy applies.
-- **Hosting by Render.** Our backend server and database are hosted by
-  Render, which processes requests on our behalf as described above.
+- **Hosting by Render.** Our backend server runs on Render, in Frankfurt,
+  Germany, which processes requests on our behalf as described above.
+- **Database by Supabase.** Our database is hosted by Supabase. It holds
+  the public charging station data and, as described above, alert data
+  and feedback you send. It never holds your location or vehicle profile.
 
 ## 4. Data storage and retention
 
@@ -191,6 +194,9 @@ objection. Contact us using the details below with any request. Because
 feedback and request logs aren't linked to any account or identity, we
 usually can't tell which entries came from you. If you want a feedback
 comment removed, tell us what it said and roughly when you sent it.
+You also have the right to lodge a complaint with a data protection
+authority. In Portugal this is the Comissão Nacional de Proteção de
+Dados (CNPD, [www.cnpd.pt](https://www.cnpd.pt)).
 
 ## 6. Children's privacy
 

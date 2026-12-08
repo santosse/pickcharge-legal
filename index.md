@@ -5,7 +5,7 @@ title: PickCharge
 
 # PickCharge
 
-EV charging prices & availability in Portugal, Açores and Madeira.
+EV charging prices & availability in Portugal (mainland, the Azores and Madeira) and Spain.
 
 - [Privacy Policy](./privacy.html)
 - [Terms of Service](./terms.html)
