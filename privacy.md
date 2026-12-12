@@ -9,7 +9,7 @@ This policy explains what information the **PickCharge** app collects,
 how it's used, and the choices you have. It describes the App as it
 currently works.
 
-**Last updated:** 2026-12-08
+**Last updated:** 2026-12-12
 
 ## 1. Information we collect
 
@@ -91,6 +91,19 @@ so we can read it and improve the App. It isn't linked to your name,
 your subscription, or your location. Please don't put personal
 information in the comment.
 
+**Problem reports.** If you use *Report a problem* on a station, the App
+sends what went wrong, chosen from a fixed list (it didn't start, it
+stopped on its own, it gave less power than advertised, it only starts
+with the operator's app, or a cable or connector is damaged), and, only
+for less power, the most power your car got if you enter it. We store
+that with the station, the time, and a random identifier the App creates
+for reports only. That identifier is not the one used for alerts, and it
+isn't linked to your name, Google account, phone number, push token,
+purchase token or location. It lets us count each device once, so one
+driver can't look like several, and limit how many reports a device can
+send in a day. Other drivers see a problem on the station once at least
+two devices report it, as a count, never who reported it.
+
 **App preferences.** Your language choice, whether price alerts are on,
 and whether you've already seen the onboarding screens and tips are
 stored only on your device.
@@ -103,7 +116,8 @@ other account or contact information. The App has no sign-up or login.
 Location and vehicle profile data are used exclusively to answer your
 in-app requests: finding nearby stations, and estimating reachability,
 cost, and charging time for your selected vehicle. Feedback is used only
-to understand and improve the App. Alert data is used only to deliver the alerts you turned on. Your
+to understand and improve the App. Problem reports are used only to warn
+other drivers about chargers that don't work as advertised. Alert data is used only to deliver the alerts you turned on. Your
 subscription purchase token is used solely to verify you have Premium
 before answering a Premium request and, for devices with alerts, to
 re-check that once a day.
@@ -180,7 +194,8 @@ record, including its push token and purchase token, is deleted 30 days
 after it last had an alert. Turning price alerts off removes those
 alerts straight away, and you can cancel any alert in the App.
 Feedback you send is kept in our database for as long as it's useful for
-improving the App.
+improving the App. Problem reports are shown to other drivers for 2 weeks
+and deleted 30 days after they were sent.
 
 ## 5. Your rights
 
@@ -194,6 +209,9 @@ objection. Contact us using the details below with any request. Because
 feedback and request logs aren't linked to any account or identity, we
 usually can't tell which entries came from you. If you want a feedback
 comment removed, tell us what it said and roughly when you sent it.
+Problem reports aren't linked to you either and are deleted after 30
+days; to have yours removed sooner, tell us the station and roughly
+when you sent it.
 You also have the right to lodge a complaint with a data protection
 authority. In Portugal this is the Comissão Nacional de Proteção de
 Dados (CNPD, [www.cnpd.pt](https://www.cnpd.pt)).
